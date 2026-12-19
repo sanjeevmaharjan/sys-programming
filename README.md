@@ -18,7 +18,7 @@ Requirements: GNU Make, a C (`C17`) compiler, and GoogleTest with `pkg-config`
 for running tests.
 
 ```sh
-make          # Build the main program and all chapter 1 and 5 examples
+make          # Build the main program and supported chapter examples
 make test     # Build and run the GoogleTest suite
 make ch01-hw  # Build one chapter 1 example
 make ch05-argv # Build one chapter 5 example
@@ -46,6 +46,49 @@ Build a target with `make <target>`, then run its binary from
 > `make ch01-welcome`. Its source is intentionally erroneous, so compilation
 > will fail by design.
 
+## Chapter 2 examples
+
+| Make target | Binary |
+|---|---|
+| `ch02-argv` | `build/bin/ch02_file_io/argv` |
+| `ch02-close-stderr` | `build/bin/ch02_file_io/close-stderr` |
+| `ch02-fds` | `build/bin/ch02_file_io/fds` |
+| `ch02-hole` | `build/bin/ch02_file_io/hole` |
+| `ch02-lseek` | `build/bin/ch02_file_io/lseek` |
+| `ch02-lseek-to-end` | `build/bin/ch02_file_io/lseek-to-end` |
+| `ch02-openat` | `build/bin/ch02_file_io/openat` |
+| `ch02-openex` | `build/bin/ch02_file_io/openex` |
+| `ch02-openmax` | `build/bin/ch02_file_io/openmax` |
+| `ch02-redir` | `build/bin/ch02_file_io/redir` |
+| `ch02-rwex` | `build/bin/ch02_file_io/rwex` |
+| `ch02-sync-cat` | `build/bin/ch02_file_io/sync-cat` |
+
+## Chapter 3 examples
+
+| Make target | Binary |
+|---|---|
+| `ch03-access` | `build/bin/ch03_files_dirs/access` |
+| `ch03-cd` | `build/bin/ch03_files_dirs/cd` |
+| `ch03-chmod` | `build/bin/ch03_files_dirs/chmod` |
+| `ch03-chown` | `build/bin/ch03_files_dirs/chown` |
+| `ch03-lns` | `build/bin/ch03_files_dirs/lns` |
+| `ch03-myuids` | `build/bin/ch03_files_dirs/myuids` |
+| `ch03-rename` | `build/bin/ch03_files_dirs/rename` |
+| `ch03-setuid` | `build/bin/ch03_files_dirs/setuid` |
+| `ch03-simple-ls-stat` | `build/bin/ch03_files_dirs/simple-ls-stat` |
+| `ch03-size` | `build/bin/ch03_files_dirs/size` |
+| `ch03-still-simple-ls` | `build/bin/ch03_files_dirs/still-simple-ls` |
+| `ch03-umask` | `build/bin/ch03_files_dirs/umask` |
+| `ch03-wait-unlink` | `build/bin/ch03_files_dirs/wait-unlink` |
+
+`make ch03-direntsize` builds the platform-specific directory entry example.
+
+## Chapter 4 examples
+
+`make ch04-sizeof` builds `build/bin/ch04_system_data/sizeof`.
+Platform-specific examples are available with `make ch04-getpw`,
+`make ch04-groups`, or `make ch04-time`.
+
 ## Chapter 5 examples
 
 Build a target with `make <target>`, then run its binary from
@@ -65,6 +108,42 @@ Build a target with `make <target>`, then run its binary from
 with one or two command-line arguments. `zombies` creates short-lived child
 processes, displays each child's state (`Z` indicates a zombie), and takes
 about 20 seconds to finish.
+
+## Chapter 6 examples
+
+| Make target | Binary |
+|---|---|
+| `ch06-eintr` | `build/bin/ch06_signals/eintr` |
+| `ch06-pending` | `build/bin/ch06_signals/pending` |
+| `ch06-reentrant` | `build/bin/ch06_signals/reentrant` |
+| `ch06-sigusr` | `build/bin/ch06_signals/sigusr` |
+
+## Chapter 8 examples
+
+| Make target | Binary |
+|---|---|
+| `ch08-dgramread` | `build/bin/ch08_ipc/dgramread` |
+| `ch08-memory-layout` | `build/bin/ch08_ipc/memory-layout` |
+| `ch08-msgrecv` | `build/bin/ch08_ipc/msgrecv` |
+| `ch08-msgsend` | `build/bin/ch08_ipc/msgsend` |
+| `ch08-pipe1` | `build/bin/ch08_ipc/pipe1` |
+| `ch08-pipe2` | `build/bin/ch08_ipc/pipe2` |
+| `ch08-popen` | `build/bin/ch08_ipc/popen` |
+| `ch08-shmdemo` | `build/bin/ch08_ipc/shmdemo` |
+| `ch08-socketpair` | `build/bin/ch08_ipc/socketpair` |
+| `ch08-udgramread` | `build/bin/ch08_ipc/udgramread` |
+| `ch08-udgramsend` | `build/bin/ch08_ipc/udgramsend` |
+
+Platform-dependent socket and System V semaphore examples are available with
+`make ch08-dgramsend`, `make ch08-semdemo`, `make ch08-strchkread`,
+`make ch08-streamread`, or `make ch08-streamwrite`.
+
+## Chapter 9 examples
+
+`make ch09-prng` builds `build/bin/ch09_security/prng`.
+The remaining examples are available on demand:
+`make ch09-const`, `make ch09-getpass`, and `make ch09-rand`.
+The OpenSSL example requires OpenSSL development libraries.
 
 To compile the currently open C file in VS Code, run the
 **Compile current C file (Debug)** task. From a terminal, use
