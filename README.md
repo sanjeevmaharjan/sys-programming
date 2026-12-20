@@ -203,3 +203,12 @@ Build a target with `make <target>`, then run its binary from
 To compile the currently open C file in VS Code, run the
 **Compile current C file (Debug)** task. From a terminal, use
 `make debug-current DEBUG_SOURCE=path/to/file.c`.
+
+## Attribution and licensing
+
+The chapter examples are lecture code from CSCI 7645, based on Jan
+Schaumann's *Advanced Programming in the UNIX Environment* course material
+(public domain; see the header in each such file) and BSD-licensed code
+from the University of California (see the copyright and license notice in
+each such file, e.g. `getpw.c`, `groups.c`, and the socket examples).
+Files without a license header are course-provided examples kept for study.
